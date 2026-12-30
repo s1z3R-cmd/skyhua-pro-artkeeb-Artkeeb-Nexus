@@ -18,13 +18,13 @@ manifest:
       url-base: https://github.com/a741725193
   projects:
     - name: zmk
+      revision: e5c9b6915b56801193e359dd9bad4a167ce0d1b8
       remote: cormoran
-      revision: main+dya
       import: app/west.yml
       clone-depth: 1
     - name: zephyr
+      revision: 63363d92c475ad203b35e9047cef7ecd8706a6fc
       remote: cormoran
-      revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
       clone-depth: 1
       import:
         name-blocklist:
@@ -48,42 +48,58 @@ manifest:
           - chre
     # ---- ZMK 4.1 DYA feature modules ----
     - name: zmk-driver-pmw3610-with-custom-studio-rpc
+      revision: 5c34ea0eec246a1c986111417cd779b53144629a
       import: true
     - name: zmk-behavior-runtime-sensor-rotate
+      revision: 8b1125ed676c1f5e14145d217984f33d0ebdcef4
       import: true
     - name: zmk-module-ble-management
+      revision: 57738cc4fc6ba80e82a7ac57741a0339cb186cd4
       import: true
     - name: zmk-module-battery-history
+      revision: 307755dd2ad4d320e14de162e8e5ef018f29d929
     - name: zmk-module-settings-rpc
+      revision: 78f86df9e6c5edaf57bef3ccbd7f360cfdf49291
       import: true
     - name: zmk-module-runtime-input-processor
+      revision: decf628d7ce5ed95b520c650824c28ea9de649c1
       import: true
     - name: zmk-feature-custom-settings
+      revision: c6a7fef3a3be3d3ace5de9a4b0628c6418cd1f3f
       import: true
     - name: zmk-feature-fast-keymap
+      revision: 21d9af3c2ad694f823ad007b361b091c1e366eee
       import: true
     - name: zmk-feature-device-info
+      revision: 8cedd2dd9f04e19ea5a17b94914dd47a09d8db11
       import: true
     - name: zmk-feature-watchdog
+      revision: 84ad14c6c3645dc40b23f45d08ab45418655f912
     - name: zmk-feature-input-stream
+      revision: aeb015908a42a7615ccdccc7feb3a10d23132a71
       import: true
     - name: zmk-feature-module-physical-layout
+      revision: 4f18de45dc27820725d267916b4cdacc0e0b6cf9
       import: true
     - name: zmk-feature-default-layer
+      revision: b25cb5b324da2d9bbc84e1877c775f5b2b7c6845
       import: true
-      revision: codex/custom-rpc-rewrite
     - name: zmk-feature-os-detection
+      revision: 3052679f645b8fc1997275c2eaa6b86bdd55ca01
       import: true
     - name: zmk-feature-runtime-macro
+      revision: 38530962eb7061b60efcb98e84585cfb1f0cb6de
       import: true
     - name: zmk-feature-runtime-combo
+      revision: d9490e7b5d41c516221d131241009e81740efcee
       import: true
     - name: zmk-feature-kscan-diagnostics
+      revision: 1432f7fe0cfe903cd7d3c9931ae6bd6f2e1f328e
     # ---- third-party helpers still needed by this firmware ----
     - name: mario-peripheral-animation
+      revision: 1aa3950d6c86b4240b3f79d06bdbb04c5d920711
       remote: gpeye
-      revision: main
     # ---- custom nice!view HUD ----
     - name: zmk-hud
+      revision: 673f6b1f1282b168463da9925cc6fede769013ba
       remote: a741725193
-      revision: main
